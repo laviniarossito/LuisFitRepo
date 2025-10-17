@@ -27,10 +27,16 @@ public class Pessoa {
 		return idadeAt;
 	}
 
-
-	//Setters
-	public void setID(String idPar){
+	public void setID(int idPar){
 		this.idAt = idPar;
+	}
+	
+	public void setNome(String nomePar){
+		this.nomeAt = nomePar;
+	}
+
+	public void setIdade(int idadePar){
+		this.idadeAt = idadePar;
 	}
 
 	
