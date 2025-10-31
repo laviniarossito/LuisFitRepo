@@ -16,4 +16,11 @@ public class Treinador extends Pessoa {
 		this.especialidadeAt = especialidadePar;
 	}
 	
+	@Override
+	public void mostrarInformacoes() {
+		System.out.println("Dados do Treinador");
+		super.mostrarInformacoes();
+		System.out.println( "- - - - - - - - -");
+	}
+
 }

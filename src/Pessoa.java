@@ -39,5 +39,11 @@ public class Pessoa {
 		this.idadeAt = idadePar;
 	}
 
+	public void mostrarInformacoes() {
+		System.out.println(idAt);
+		System.out.println(nomeAt);
+		System.out.println(idadeAt);
+	}
+
 	
 }

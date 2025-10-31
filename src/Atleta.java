@@ -16,4 +16,11 @@ public class Atleta extends Pessoa {
 		this.modalidadeAt = modalidadePar;
 	}
 	
+	@Override
+	public void mostrarInformacoes() {
+		System.out.println("Dados do Atleta");
+		super.mostrarInformacoes();
+		System.out.println( "- - - - - - - ");
+	}
+	
 }
